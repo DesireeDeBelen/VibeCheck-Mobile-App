@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FileProvider path configuration.
+    Maps "vibecheck_reports" to the app's external Documents folder.
+    This allows generated PDF and CSV files to be shared with other apps
+    securely without exposing raw file paths.
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path
+        name="vibecheck_reports"
+        path="Documents/" />
+</paths>

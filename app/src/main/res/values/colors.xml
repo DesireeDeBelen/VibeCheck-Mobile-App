@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- VibeCheck Design System -->
+    <color name="background">#FDF6F0</color>      <!-- Off-white app background -->
+    <color name="primary">#06302B</color>         <!-- Primary dark green -->
+    <color name="primary_dark">#041F1B</color>    <!-- Darker shade (status bar) -->
+    <color name="white">#FFFFFF</color>           <!-- Cards / navigation -->
+    <color name="text_primary">#06302B</color>    <!-- Main text -->
+    <color name="text_secondary">#6B6B6B</color>  <!-- Subtitles / hints -->
+    <color name="error">#C0392B</color>           <!-- Error / validation text -->
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VibeCheck</string>
+    <string name="app_tagline">Real-time Polling for Academics</string>
+
+    <!-- Home screen -->
+    <string name="home_subtitle">What would you like to do today?</string>
+    <string name="join_poll">Join a Poll</string>
+    <string name="join_poll_desc">Enter a 6-digit code to participate</string>
+    <string name="create_poll">Create a Poll</string>
+    <string name="create_poll_desc">Start a new poll for your group</string>
+    <string name="manage_polls">My Polls</string>
+    <string name="manage_polls_desc">Open, close, or reset your polls</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+
+    <!-- Join Poll screen -->
+    <string name="join_poll_subtitle">Enter the 6-digit code shared by your poll host.</string>
+    <string name="code_hint">000000</string>
+    <string name="btn_join">Join Poll</string>
+    <string name="poll_found_title">Poll Found</string>
+    <string name="error_empty_code">Please enter a poll code.</string>
+    <string name="error_invalid_length">The code must be exactly 6 digits.</string>
+    <string name="error_poll_not_found">No poll found with that code. Please check and try again.</string>
+    <string name="error_poll_closed">This poll is closed and no longer accepts responses.</string>
+    <string name="error_read_failed">Could not read the poll data. Please try again.</string>
+    <string name="error_connection">Connection error. Please check your internet and try again.</string>
+
+    <!-- Create Poll screen -->
+    <string name="create_poll_subtitle">Pick a template or build your own poll.</string>
+    <string name="templates_label">QUICK TEMPLATES</string>
+    <string name="template_meeting_name">Meeting Scheduler</string>
+    <string name="template_meeting_desc">Find the best time</string>
+    <string name="template_project_name">Project Topic</string>
+    <string name="template_project_desc">Choose a topic</string>
+    <string name="template_vibe_name">Vibe Check</string>
+    <string name="template_vibe_desc">Gauge the mood</string>
+    <string name="template_custom_name">Custom</string>
+    <string name="template_custom_desc">Start from scratch</string>
+    <string name="poll_title_label">POLL TITLE</string>
+    <string name="title_hint">e.g. What time works best?</string>
+    <string name="options_label">ANSWER OPTIONS</string>
+    <string name="option_hint">Enter an option</string>
+    <string name="add_option">+  Add Option</string>
+    <string name="remove_option">Remove option</string>
+    <string name="anonymous_title">Anonymous Responses</string>
+    <string name="anonymous_desc">Hide who voted for each option</string>
+    <string name="btn_create_poll">Create Poll</string>
+    <string name="error_title_required">Please enter a poll title.</string>
+    <string name="error_min_options">Please add at least 2 options with text.</string>
+    <string name="error_not_signed_in">You are not signed in. Please restart the app.</string>
+    <string name="error_code_generation">Could not generate a unique poll code. Please try again.</string>
+    <string name="error_save_failed">Could not save the poll. Please try again.</string>
+    <string name="toast_max_options">You can add up to 8 options.</string>
+    <string name="toast_min_options">A poll needs at least 2 options.</string>
+    <string name="toast_code_copied">Poll code copied to clipboard.</string>
+    <string name="poll_created_title">Poll Created</string>
+    <string name="btn_copy_done">Copy Code &amp; Done</string>
+    <string name="btn_done">Done</string>
+
+    <!-- Voting screen -->
+    <string name="anonymous_badge">Anonymous Poll</string>
+    <string name="vote_select_label">SELECT YOUR ANSWER</string>
+    <string name="btn_submit_vote">Submit Vote</string>
+    <string name="error_select_option">Please select an option first.</string>
+    <string name="error_vote_failed">Could not submit your vote. Please try again.</string>
+    <string name="msg_vote_submitted_title">Vote Submitted!</string>
+    <string name="msg_vote_submitted_subtitle">Your response has been recorded. Tap the button below to watch results update in real-time.</string>
+    <string name="msg_already_voted_title">Already Voted</string>
+    <string name="msg_already_voted_subtitle">You have already submitted a response for this poll. Tap below to see the current standings.</string>
+    <string name="msg_poll_closed_title">Poll is Closed</string>
+    <string name="msg_poll_closed_subtitle">This poll has ended. Tap below to see the final results.</string>
+
+    <!-- Live Results screen -->
+    <string name="live_badge">● LIVE</string>
+    <string name="total_votes_label">Total Votes</string>
+    <string name="results_chart_label">RESULTS</string>
+    <string name="breakdown_label">BREAKDOWN</string>
+    <string name="btn_view_results">View Live Results</string>
+    <string name="no_votes_yet">No votes yet — be the first!</string>
+
+    <!-- Manage Polls screen -->
+    <string name="manage_polls_subtitle">Polls you have created</string>
+    <string name="no_polls_yet">You haven\'t created any polls yet.\nTap \"Create a Poll\" on the home screen to get started.</string>
+    <string name="poll_code_prefix">Code: </string>
+    <string name="poll_status_open">OPEN</string>
+    <string name="poll_status_closed">CLOSED</string>
+    <string name="btn_open">Open</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_report">Generate Report</string>
+    <string name="reset_poll_title">Reset Poll?</string>
+    <string name="reset_poll_message">This will permanently delete all votes and reopen the poll. This cannot be undone.</string>
+    <string name="btn_reset_confirm">Yes, Reset</string>
+    <string name="toast_poll_opened">Poll is now open.</string>
+    <string name="toast_poll_closed">Poll is now closed.</string>
+    <string name="toast_poll_reset">Poll has been reset. All votes cleared.</string>
+    <string name="toast_action_failed">Action failed. Please try again.</string>
+
+    <!-- Report / Export screen -->
+    <string name="export_report">Export Report</string>
+    <string name="export_report_subtitle">Preview and download your poll results.</string>
+    <string name="report_heading">VibeCheck Poll Report</string>
+    <string name="report_generated_prefix">Generated:</string>
+    <string name="label_poll_title">POLL TITLE</string>
+    <string name="label_poll_code">CODE</string>
+    <string name="label_status">STATUS</string>
+    <string name="label_total_votes">TOTAL VOTES</string>
+    <string name="label_option_col">OPTION</string>
+    <string name="label_votes_col">VOTES</string>
+    <string name="report_footer">Generated by VibeCheck</string>
+    <string name="btn_export_pdf">Export as PDF</string>
+    <string name="btn_export_csv">Export as CSV</string>
+    <string name="error_export">Export failed. Please try again.</string>
+    <string name="error_no_data">Could not load poll data.</string>
+    <string name="share_report_title">Share Report via</string>
+    <string name="share_subject_prefix">VibeCheck Poll Report — </string>
+</resources>

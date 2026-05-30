@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "546807982566",
+    "project_id": "vibecheck-polls",
+    "storage_bucket": "vibecheck-polls.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546807982566:android:d8e9576e9cdef8e01b4e27",
+        "android_client_info": {
+          "package_name": "com.debelen.vibecheck"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDV98pGcHQIW2uwahM9F_fORUUKczYJcOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
